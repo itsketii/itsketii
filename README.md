@@ -23,3 +23,5 @@
 <a href="mailto:ketsia.kouadio@iit.ci"><img src="./assets/link-email.svg" width="16%" alt="Email" /></a><a href="https://itsketii.github.io/Projet-4-PORTFOLIO/"><img src="./assets/link-portfolio.svg" width="16%" alt="Portfolio" /></a><a href="https://www.linkedin.com/in/ketsia-marie-aude-affoua-kouadio"><img src="./assets/link-linkedin.svg" width="16%" alt="LinkedIn" /></a><a href="https://github.com/itsketii"><img src="./assets/link-github.svg" width="16%" alt="GitHub" /></a><a href="https://instagram.com/_its__kety"><img src="./assets/link-instagram.svg" width="16%" alt="Instagram" /></a><a href="https://twitter.com/_its__kety"><img src="./assets/link-twitter.svg" width="16%" alt="Twitter" /></a>
 
 </div>
+
+[![itsketii's GitHub stats](https://gitshine.com/card/itsketii)](https://gitshine.com/stats/itsketii)
