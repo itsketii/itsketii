@@ -12,6 +12,9 @@
     <img src="https://streak-stats.demolab.com/?user=itsketii&theme=midnight-purple&hide_border=true" />
     <img src="https://github-readme-stats.shion.dev/api?username=itsketii&theme=midnight-purple&hide_border=true&include_all_commits=true&count_private=true" />
     <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=itsketii&theme=midnight-purple&hide_border=true&include_all_commits=true&count_private=true&layout=compact" />
+    <a href="https://gitshine.com/stats/itsketii">
+  <img src="https://gitshine.com/card/itsketii?theme=tokyonight&layout=sky" />
+</a>
 </p>
 
 <img src="./assets/label-music.svg" width="100%" alt="Dernière écoute" />
@@ -23,7 +26,3 @@
 <a href="mailto:ketsia.kouadio@iit.ci"><img src="./assets/link-email.svg" width="16%" alt="Email" /></a><a href="https://itsketii.github.io/Projet-4-PORTFOLIO/"><img src="./assets/link-portfolio.svg" width="16%" alt="Portfolio" /></a><a href="https://www.linkedin.com/in/ketsia-marie-aude-affoua-kouadio"><img src="./assets/link-linkedin.svg" width="16%" alt="LinkedIn" /></a><a href="https://github.com/itsketii"><img src="./assets/link-github.svg" width="16%" alt="GitHub" /></a><a href="https://instagram.com/_its__kety"><img src="./assets/link-instagram.svg" width="16%" alt="Instagram" /></a><a href="https://twitter.com/_its__kety"><img src="./assets/link-twitter.svg" width="16%" alt="Twitter" /></a>
 
 </div>
-
-[![itsketii's GitHub stats](https://gitshine.com/card/itsketii)](https://gitshine.com/stats/itsketii)
-
-[![itsketii's GitHub stats](https://gitshine.com/card/itsketii?theme=tokyonight&layout=sky)](https://gitshine.com/stats/itsketii)
