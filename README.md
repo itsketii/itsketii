@@ -25,3 +25,5 @@
 </div>
 
 [![itsketii's GitHub stats](https://gitshine.com/card/itsketii)](https://gitshine.com/stats/itsketii)
+
+[![itsketii's GitHub stats](https://gitshine.com/card/itsketii?theme=tokyonight&layout=sky)](https://gitshine.com/stats/itsketii)
