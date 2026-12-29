@@ -1,0 +1,43 @@
+name: Update Projets Choisis
+
+on:
+  schedule:
+    # Runs every day at 06:00 UTC
+    - cron: "0 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh-projects:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Regenerate project cards & README section
+        env:
+          GITHUB_USER: itsketii
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          # Optional: add a repository secret named TRAFFIC_TOKEN (classic PAT with `repo`
+          # or fine-grained PAT with `Administration: Read`) to rank by real 14-day view counts.
+          TRAFFIC_TOKEN: ${{ secrets.TRAFFIC_TOKEN }}
+        run: python scripts/update_projects.py
+
+      - name: Commit & push changes if any
+        run: |
+          if [ -n "$(git status --porcelain)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add README.md assets/project-*.svg
+            git commit -m "chore: refresh top projects cards"
+            git push
+          else
+            echo "No changes to commit."
+          fi

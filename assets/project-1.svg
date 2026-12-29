@@ -1,0 +1,49 @@
+<svg width="448" height="134" viewBox="0 0 448 134" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="pBg1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#17092d" />
+      <stop offset="100%" stop-color="#0b0317" />
+    </linearGradient>
+    <linearGradient id="pSt1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f9a8d4" stop-opacity="0.72" />
+      <stop offset="100%" stop-color="#6d28d9" stop-opacity="0.32" />
+    </linearGradient>
+    <clipPath id="pClip1">
+      <rect x="0" y="0" width="448" height="134" rx="18" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#pClip1)">
+    <rect width="448" height="134" fill="url(#pBg1)" />
+    <!-- Subtle Matrix 0/1 shimmer on the right edge -->
+    <g opacity="0.55"><text font-family="'JetBrains Mono',Consolas,monospace" font-size="11"><tspan x="354" y="0" fill="#a855f7" opacity="0.08">1</tspan><tspan x="354" y="13" fill="#a855f7" opacity="0.13">0</tspan><tspan x="354" y="26" fill="#a855f7" opacity="0.18">0</tspan><tspan x="354" y="39" fill="#a855f7" opacity="0.24">0</tspan><tspan x="354" y="52" fill="#a855f7" opacity="0.29">1</tspan><tspan x="354" y="65" fill="#a855f7" opacity="0.34">1</tspan><tspan x="354" y="78" fill="#a855f7" opacity="0.4">1</tspan><tspan x="354" y="91" fill="#a855f7" opacity="0.45">1</tspan><tspan x="354" y="104" fill="#f5d0fe" opacity="0.5">1</tspan></text><animateTransform attributeName="transform" type="translate" from="0 -120" to="0 140" dur="6.56s" begin="-4.62s" repeatCount="indefinite" /></g>
+    <g opacity="0.55"><text font-family="'JetBrains Mono',Consolas,monospace" font-size="11"><tspan x="370" y="0" fill="#a855f7" opacity="0.08">1</tspan><tspan x="370" y="13" fill="#a855f7" opacity="0.13">0</tspan><tspan x="370" y="26" fill="#a855f7" opacity="0.18">0</tspan><tspan x="370" y="39" fill="#a855f7" opacity="0.24">1</tspan><tspan x="370" y="52" fill="#a855f7" opacity="0.29">1</tspan><tspan x="370" y="65" fill="#a855f7" opacity="0.34">0</tspan><tspan x="370" y="78" fill="#a855f7" opacity="0.4">1</tspan><tspan x="370" y="91" fill="#a855f7" opacity="0.45">0</tspan><tspan x="370" y="104" fill="#f5d0fe" opacity="0.5">0</tspan></text><animateTransform attributeName="transform" type="translate" from="0 -120" to="0 140" dur="5.81s" begin="-2.4s" repeatCount="indefinite" /></g>
+    <g opacity="0.55"><text font-family="'JetBrains Mono',Consolas,monospace" font-size="11"><tspan x="386" y="0" fill="#a855f7" opacity="0.08">1</tspan><tspan x="386" y="13" fill="#a855f7" opacity="0.13">0</tspan><tspan x="386" y="26" fill="#a855f7" opacity="0.18">1</tspan><tspan x="386" y="39" fill="#a855f7" opacity="0.24">0</tspan><tspan x="386" y="52" fill="#a855f7" opacity="0.29">0</tspan><tspan x="386" y="65" fill="#a855f7" opacity="0.34">0</tspan><tspan x="386" y="78" fill="#a855f7" opacity="0.4">1</tspan><tspan x="386" y="91" fill="#a855f7" opacity="0.45">1</tspan><tspan x="386" y="104" fill="#f5d0fe" opacity="0.5">1</tspan></text><animateTransform attributeName="transform" type="translate" from="0 -120" to="0 140" dur="7.99s" begin="-0.02s" repeatCount="indefinite" /></g>
+    <g opacity="0.55"><text font-family="'JetBrains Mono',Consolas,monospace" font-size="11"><tspan x="402" y="0" fill="#a855f7" opacity="0.08">0</tspan><tspan x="402" y="13" fill="#a855f7" opacity="0.13">0</tspan><tspan x="402" y="26" fill="#a855f7" opacity="0.18">0</tspan><tspan x="402" y="39" fill="#a855f7" opacity="0.24">1</tspan><tspan x="402" y="52" fill="#a855f7" opacity="0.29">1</tspan><tspan x="402" y="65" fill="#a855f7" opacity="0.34">0</tspan><tspan x="402" y="78" fill="#a855f7" opacity="0.4">0</tspan><tspan x="402" y="91" fill="#a855f7" opacity="0.45">1</tspan><tspan x="402" y="104" fill="#f5d0fe" opacity="0.5">0</tspan></text><animateTransform attributeName="transform" type="translate" from="0 -120" to="0 140" dur="5.39s" begin="-3.52s" repeatCount="indefinite" /></g>
+    <g opacity="0.55"><text font-family="'JetBrains Mono',Consolas,monospace" font-size="11"><tspan x="418" y="0" fill="#a855f7" opacity="0.08">1</tspan><tspan x="418" y="13" fill="#a855f7" opacity="0.13">0</tspan><tspan x="418" y="26" fill="#a855f7" opacity="0.18">1</tspan><tspan x="418" y="39" fill="#a855f7" opacity="0.24">1</tspan><tspan x="418" y="52" fill="#a855f7" opacity="0.29">1</tspan><tspan x="418" y="65" fill="#a855f7" opacity="0.34">0</tspan><tspan x="418" y="78" fill="#a855f7" opacity="0.4">0</tspan><tspan x="418" y="91" fill="#a855f7" opacity="0.45">1</tspan><tspan x="418" y="104" fill="#f5d0fe" opacity="0.5">0</tspan></text><animateTransform attributeName="transform" type="translate" from="0 -120" to="0 140" dur="8.42s" begin="-4.01s" repeatCount="indefinite" /></g>
+    <rect x="330" y="0" width="118" height="134" fill="#0b0317" fill-opacity="0.42" />
+
+    <!-- Rank pill -->
+    <rect x="20" y="18" width="44" height="22" rx="11" fill="#261046" stroke="#f9a8d4" stroke-opacity="0.55" stroke-width="1" />
+    <text x="42" y="33" text-anchor="middle" font-family="'JetBrains Mono',Consolas,monospace" font-size="10.5" font-weight="700" fill="#f9a8d4">#01</text>
+
+    <!-- Click hint -->
+    <text x="426" y="33" text-anchor="end" font-family="-apple-system,sans-serif" font-size="13" fill="#f9a8d4" opacity="0.9">↗</text>
+
+    <!-- Repo title -->
+    <text x="74" y="34" font-family="Georgia,'Times New Roman',serif" font-size="17" font-weight="700" fill="#faf5ff">GestionUniversite</text>
+
+    <!-- Description -->
+    <text x="20" y="65" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="12.2" fill="#d8c8f2">Application de gestion universitaire pour le</text>
+    <text x="20" y="83" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="12.2" fill="#d8c8f2">suivi académique et administratif.</text>
+
+    <!-- Footer metadata -->
+    <circle cx="26" cy="111" r="4.5" fill="#a855f7" />
+    <text x="38" y="115" font-family="'JetBrains Mono',Consolas,monospace" font-size="11" fill="#ede9fe">C#</text>
+
+    <rect x="314" y="99" width="114" height="22" rx="11" fill="#1e0b3a" stroke="#a855f7" stroke-opacity="0.45" stroke-width="1" />
+    <text x="371" y="114" text-anchor="middle" font-family="'JetBrains Mono',Consolas,monospace" font-size="10.5" fill="#f3e8ff">★ 2  ·  ⑂ 1</text>
+  </g>
+
+  <rect x="0.8" y="0.8" width="446.4" height="132.4" rx="18" stroke="url(#pSt1)" stroke-width="1.2" />
+</svg>

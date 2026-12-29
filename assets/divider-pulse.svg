@@ -1,0 +1,23 @@
+<svg width="920" height="26" viewBox="0 0 920 26" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="lineG" x1="0" y1="0" x2="920" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0" />
+      <stop offset="35%" stop-color="#a855f7" stop-opacity="0.65" />
+      <stop offset="50%" stop-color="#f9a8d4" stop-opacity="0.95" />
+      <stop offset="65%" stop-color="#a855f7" stop-opacity="0.65" />
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="sweep" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#fde8ff" stop-opacity="0" />
+      <stop offset="50%" stop-color="#fde8ff" stop-opacity="1" />
+      <stop offset="100%" stop-color="#fde8ff" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <line x1="40" y1="13" x2="880" y2="13" stroke="url(#lineG)" stroke-width="1.2" />
+  <rect x="0" y="12" width="120" height="2" rx="1" fill="url(#sweep)">
+    <animate attributeName="x" values="-120;920" dur="5.2s" repeatCount="indefinite" />
+  </rect>
+  <path d="M 460 5 Q 460 13 468 13 Q 460 13 460 21 Q 460 13 452 13 Q 460 13 460 5 Z" fill="#f9a8d4">
+    <animate attributeName="opacity" values="0.55;1;0.55" dur="3s" repeatCount="indefinite" />
+  </path>
+</svg>

@@ -1,0 +1,60 @@
+<svg width="920" height="224" viewBox="0 0 920 224" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="skBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#140728" />
+      <stop offset="100%" stop-color="#0b0318" />
+    </linearGradient>
+    <linearGradient id="skStroke" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#c084fc" stop-opacity="0.5" />
+      <stop offset="100%" stop-color="#f9a8d4" stop-opacity="0.26" />
+    </linearGradient>
+  </defs>
+
+  <!-- Left: Stack -->
+  <rect x="0.7" y="0.7" width="400" height="222.6" rx="20" fill="url(#skBg)" stroke="url(#skStroke)" stroke-width="1.2" />
+  <text x="28" y="38" font-family="'JetBrains Mono',Consolas,monospace" font-size="11" fill="#c084fc" letter-spacing="1.6">✦  MA PALETTE TECHNIQUE</text>
+  <text x="28" y="60" font-family="Georgia,'Times New Roman',serif" font-style="italic" font-size="12.5" fill="#b8a4d9">Mes langages &amp; outils de prédilection</text>
+  <rect x="28" y="78" width="67.6" height="24" rx="12" fill="#200d3d" stroke="#9333ea" stroke-width="1" /><text x="61.8" y="94" text-anchor="middle" font-family="'JetBrains Mono',Consolas,monospace" font-size="11" fill="#f3e8ff">Python</text>
+  <rect x="104" y="78" width="56" height="24" rx="12" fill="#200d3d" stroke="#9333ea" stroke-width="1" /><text x="132.0" y="94" text-anchor="middle" font-family="'JetBrains Mono',Consolas,monospace" font-size="11" fill="#f3e8ff">Dart</text>
+  <rect x="168" y="78" width="75.2" height="24" rx="12" fill="#200d3d" stroke="#9333ea" stroke-width="1" /><text x="205.6" y="94" text-anchor="middle" font-family="'JetBrains Mono',Consolas,monospace" font-size="11" fill="#f3e8ff">Flutter</text>
+  <rect x="251" y="78" width="56" height="24" rx="12" fill="#200d3d" stroke="#9333ea" stroke-width="1" /><text x="279.0" y="94" text-anchor="middle" font-family="'JetBrains Mono',Consolas,monospace" font-size="11" fill="#f3e8ff">C#</text>
+  <rect x="315" y="78" width="56" height="24" rx="12" fill="#200d3d" stroke="#9333ea" stroke-width="1" /><text x="343.0" y="94" text-anchor="middle" font-family="'JetBrains Mono',Consolas,monospace" font-size="11" fill="#f3e8ff">Java</text>
+  <rect x="28" y="110" width="56" height="24" rx="12" fill="#200d3d" stroke="#9333ea" stroke-width="1" /><text x="56.0" y="126" text-anchor="middle" font-family="'JetBrains Mono',Consolas,monospace" font-size="11" fill="#f3e8ff">C</text>
+  <rect x="92" y="110" width="56" height="24" rx="12" fill="#200d3d" stroke="#9333ea" stroke-width="1" /><text x="120.0" y="126" text-anchor="middle" font-family="'JetBrains Mono',Consolas,monospace" font-size="11" fill="#f3e8ff">HTML</text>
+  <rect x="156" y="110" width="56" height="24" rx="12" fill="#200d3d" stroke="#9333ea" stroke-width="1" /><text x="184.0" y="126" text-anchor="middle" font-family="'JetBrains Mono',Consolas,monospace" font-size="11" fill="#f3e8ff">CSS</text>
+  <rect x="220" y="110" width="98.0" height="24" rx="12" fill="#200d3d" stroke="#9333ea" stroke-width="1" /><text x="269.0" y="126" text-anchor="middle" font-family="'JetBrains Mono',Consolas,monospace" font-size="11" fill="#f3e8ff">JavaScript</text>
+  <rect x="28" y="142" width="90.4" height="24" rx="12" fill="#200d3d" stroke="#9333ea" stroke-width="1" /><text x="73.2" y="158" text-anchor="middle" font-family="'JetBrains Mono',Consolas,monospace" font-size="11" fill="#f3e8ff">Bootstrap</text>
+  <rect x="126" y="142" width="56" height="24" rx="12" fill="#200d3d" stroke="#9333ea" stroke-width="1" /><text x="154.0" y="158" text-anchor="middle" font-family="'JetBrains Mono',Consolas,monospace" font-size="11" fill="#f3e8ff">SQL</text>
+  <text x="28" y="198" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="11.5" fill="#b8a4d9">Dis-moi si tu veux parler Flutter, Python ou mobile ✧</text>
+
+  <!-- Right: 4 Poetic Qualities -->
+  <g>
+    <rect x="418" y="0.7" width="244" height="105" rx="18" fill="url(#skBg)" stroke="url(#skStroke)" stroke-width="1.2" />
+    <text x="440" y="33" font-family="'JetBrains Mono',Consolas,monospace" font-size="11" fill="#f9a8d4" letter-spacing="1.2">✧ CURIOSITÉ</text>
+    <text x="440" y="58" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="12.3" fill="#e2d4f8">
+      <tspan x="440" dy="0">Poser mille questions pour</tspan>
+      <tspan x="440" dy="18">saisir l'âme des choses.</tspan>
+    </text>
+
+    <rect x="676" y="0.7" width="243.3" height="105" rx="18" fill="url(#skBg)" stroke="url(#skStroke)" stroke-width="1.2" />
+    <text x="698" y="33" font-family="'JetBrains Mono',Consolas,monospace" font-size="11" fill="#d8b4fe" letter-spacing="1.2">✧ BONNE HUMEUR</text>
+    <text x="698" y="58" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="12.3" fill="#e2d4f8">
+      <tspan x="698" dy="0">Garder un sourire doux,</tspan>
+      <tspan x="698" dy="18">même face aux bugs tenaces.</tspan>
+    </text>
+
+    <rect x="418" y="118.3" width="244" height="105" rx="18" fill="url(#skBg)" stroke="url(#skStroke)" stroke-width="1.2" />
+    <text x="440" y="151" font-family="'JetBrains Mono',Consolas,monospace" font-size="11" fill="#c084fc" letter-spacing="1.2">✧ PERSÉVÉRANCE</text>
+    <text x="440" y="176" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="12.3" fill="#e2d4f8">
+      <tspan x="440" dy="0">Tester, ajuster, recommencer</tspan>
+      <tspan x="440" dy="18">jusqu'à trouver la fluidité.</tspan>
+    </text>
+
+    <rect x="676" y="118.3" width="243.3" height="105" rx="18" fill="#190832" stroke="#f9a8d4" stroke-opacity="0.45" stroke-width="1.2" />
+    <text x="698" y="151" font-family="'JetBrains Mono',Consolas,monospace" font-size="11" fill="#f9a8d4" letter-spacing="1.2">✦ À FOND JUSQU'AU BOUT</text>
+    <text x="698" y="176" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="12.3" fill="#e2d4f8">
+      <tspan x="698" dy="0">Honorer chaque idée avec</tspan>
+      <tspan x="698" dy="18">cœur, soin et exigence.</tspan>
+    </text>
+  </g>
+</svg>
