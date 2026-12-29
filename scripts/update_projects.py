@@ -208,27 +208,30 @@ def pretty_title(name: str) -> str:
 def make_mini_rain(seed: int) -> str:
     rng = random.Random(seed)
     parts: list[str] = []
-    for i in range(5):
-        x = 354 + i * 16
-        dur = round(rng.uniform(4.8, 8.6), 2)
+    # Full-card flowing purple Matrix 0101010 rain
+    count = 16
+    step = 448 / count
+    for i in range(count):
+        x = round(i * step + rng.uniform(2, step - 4), 1)
+        dur = round(rng.uniform(5.2, 10.4), 2)
         delay = round(-rng.uniform(0, dur), 2)
         chars = []
-        for j in range(9):
+        for j in range(10):
             bit = rng.choice(["0", "1"])
-            op = round(0.08 + (j / 8) * 0.42, 2)
-            fill = "#f5d0fe" if j == 8 else "#a855f7"
-            chars.append(f'<tspan x="{x}" y="{j * 13}" fill="{fill}" opacity="{op}">{bit}</tspan>')
+            op = round(0.10 + (j / 9) * 0.45, 2)
+            fill = "#fde8ff" if j == 9 else ("#e9d5ff" if j >= 7 else "#c084fc")
+            chars.append(f'<tspan x="{x}" y="{j * 12}" fill="{fill}" opacity="{op}">{bit}</tspan>')
         parts.append(
-            f'<g opacity="0.55">'
-            f'<text font-family="\'JetBrains Mono\',Consolas,monospace" font-size="11">{"".join(chars)}</text>'
-            f'<animateTransform attributeName="transform" type="translate" from="0 -120" to="0 140" dur="{dur}s" begin="{delay}s" repeatCount="indefinite" />'
+            f'<g opacity="0.46">'
+            f'<text font-family="\'JetBrains Mono\',Consolas,monospace" font-size="10.5">{"".join(chars)}</text>'
+            f'<animateTransform attributeName="transform" type="translate" from="0 -120" to="0 135" dur="{dur}s" begin="{delay}s" repeatCount="indefinite" />'
             f'</g>'
         )
     return "\n    ".join(parts)
 
 
 def render_project_card(index: int, repo: dict) -> str:
-    w, h = 448, 134
+    w, h = 448, 122
     name = repo["name"]
     display = pretty_title(name)
     lang = repo.get("language") or "Code"
@@ -240,7 +243,7 @@ def render_project_card(index: int, repo: dict) -> str:
     raw_desc = (repo.get("description") or "").strip() or CURATED_DESCRIPTIONS.get(
         name, "Un projet façonné avec curiosité, soin et passion."
     )
-    lines = textwrap.wrap(raw_desc, width=48)[:2]
+    lines = textwrap.wrap(raw_desc, width=49)[:2]
     if len(lines) == 2 and len(raw_desc) > len(" ".join(lines)):
         lines[1] = lines[1].rstrip(" .,:;") + "…"
     line1 = lines[0] if lines else ""
@@ -248,52 +251,51 @@ def render_project_card(index: int, repo: dict) -> str:
 
     metric = f"👁 {views} vues" if isinstance(views, int) else f"★ {stars}  ·  ⑂ {forks}"
     rain = make_mini_rain(seed=300 + index * 17)
-    accent = "#f9a8d4" if index % 2 == 1 else "#c084fc"
+    accent = "#f9a8d4" if index % 2 == 1 else "#d8b4fe"
 
     return f'''<svg width="{w}" height="{h}" viewBox="0 0 {w} {h}" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
     <linearGradient id="pBg{index}" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#17092d" />
-      <stop offset="100%" stop-color="#0b0317" />
+      <stop offset="0%" stop-color="#2e1360" />
+      <stop offset="100%" stop-color="#1b0a3b" />
     </linearGradient>
     <linearGradient id="pSt{index}" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="{accent}" stop-opacity="0.72" />
-      <stop offset="100%" stop-color="#6d28d9" stop-opacity="0.32" />
+      <stop offset="0%" stop-color="{accent}" stop-opacity="0.82" />
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0.50" />
     </linearGradient>
     <clipPath id="pClip{index}">
-      <rect x="0" y="0" width="{w}" height="{h}" rx="18" />
+      <rect x="0" y="0" width="{w}" height="{h}" rx="16" />
     </clipPath>
   </defs>
 
   <g clip-path="url(#pClip{index})">
     <rect width="{w}" height="{h}" fill="url(#pBg{index})" />
-    <!-- Subtle Matrix 0/1 shimmer on the right edge -->
     {rain}
-    <rect x="330" y="0" width="118" height="{h}" fill="#0b0317" fill-opacity="0.42" />
+    <rect width="{w}" height="{h}" fill="#1f0c44" fill-opacity="0.34" />
 
     <!-- Rank pill -->
-    <rect x="20" y="18" width="44" height="22" rx="11" fill="#261046" stroke="{accent}" stroke-opacity="0.55" stroke-width="1" />
-    <text x="42" y="33" text-anchor="middle" font-family="'JetBrains Mono',Consolas,monospace" font-size="10.5" font-weight="700" fill="{accent}">#{index:02d}</text>
+    <rect x="18" y="15" width="42" height="20" rx="10" fill="#3a1974" fill-opacity="0.92" stroke="{accent}" stroke-opacity="0.7" stroke-width="1" />
+    <text x="39" y="29" text-anchor="middle" font-family="'JetBrains Mono',Consolas,monospace" font-size="10" font-weight="700" fill="{accent}">#{index:02d}</text>
 
     <!-- Click hint -->
-    <text x="426" y="33" text-anchor="end" font-family="-apple-system,sans-serif" font-size="13" fill="{accent}" opacity="0.9">↗</text>
+    <text x="428" y="30" text-anchor="end" font-family="-apple-system,sans-serif" font-size="13" fill="{accent}">↗</text>
 
     <!-- Repo title -->
-    <text x="74" y="34" font-family="Georgia,'Times New Roman',serif" font-size="17" font-weight="700" fill="#faf5ff">{esc(display)}</text>
+    <text x="70" y="30" font-family="Georgia,'Times New Roman',serif" font-size="16.5" font-weight="700" fill="#faf5ff">{esc(display)}</text>
 
     <!-- Description -->
-    <text x="20" y="65" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="12.2" fill="#d8c8f2">{esc(line1)}</text>
-    <text x="20" y="83" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="12.2" fill="#d8c8f2">{esc(line2)}</text>
+    <text x="18" y="59" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="12" fill="#f3e8ff">{esc(line1)}</text>
+    <text x="18" y="76" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="12" fill="#f3e8ff">{esc(line2)}</text>
 
     <!-- Footer metadata -->
-    <circle cx="26" cy="111" r="4.5" fill="{dot_color}" />
-    <text x="38" y="115" font-family="'JetBrains Mono',Consolas,monospace" font-size="11" fill="#ede9fe">{esc(lang)}</text>
+    <circle cx="24" cy="101" r="4.3" fill="{dot_color}" />
+    <text x="36" y="105" font-family="'JetBrains Mono',Consolas,monospace" font-size="10.8" fill="#faf5ff">{esc(lang)}</text>
 
-    <rect x="314" y="99" width="114" height="22" rx="11" fill="#1e0b3a" stroke="#a855f7" stroke-opacity="0.45" stroke-width="1" />
-    <text x="371" y="114" text-anchor="middle" font-family="'JetBrains Mono',Consolas,monospace" font-size="10.5" fill="#f3e8ff">{esc(metric)}</text>
+    <rect x="318" y="90" width="112" height="21" rx="10.5" fill="#36166f" fill-opacity="0.9" stroke="#c084fc" stroke-opacity="0.6" stroke-width="1" />
+    <text x="374" y="104" text-anchor="middle" font-family="'JetBrains Mono',Consolas,monospace" font-size="10.2" fill="#faf5ff">{esc(metric)}</text>
   </g>
 
-  <rect x="0.8" y="0.8" width="{w - 1.6}" height="{h - 1.6}" rx="18" stroke="url(#pSt{index})" stroke-width="1.2" />
+  <rect x="0.8" y="0.8" width="{w - 1.6}" height="{h - 1.6}" rx="16" stroke="url(#pSt{index})" stroke-width="1.2" />
 </svg>
 '''
 
@@ -311,11 +313,11 @@ def build_projects_markdown(repos: list[dict], mode: str) -> str:
             cells.append(f'<a href="{url}"><img src="./assets/project-{idx}.svg" width="49%" alt="{alt}" /></a>')
         rows.append(" ".join(cells))
 
-    grid = "\n<br/>\n".join(rows)
+    grid = "\n".join(rows)
     caption = (
-        f'<p align="center"><sub>✦ Classés par {mode} · cliquez sur une carte pour explorer le dépôt · actualisé le {today}</sub></p>'
+        f'<sub>✦ Classés par {mode} · cliquez sur une carte pour ouvrir le dépôt · {today}</sub>'
     )
-    return f"{START_MARKER}\n{grid}\n{caption}\n{END_MARKER}"
+    return f"{START_MARKER}\n{grid}\n<br/>{caption}\n{END_MARKER}"
 
 
 def update_readme(block: str) -> None:
