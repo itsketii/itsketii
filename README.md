@@ -8,10 +8,10 @@
 <img src="./assets/section-projects.svg" width="100%" alt="Projets Choisis — mis à jour automatiquement" />
 
 <!-- PROJECTS:START -->
-<a href="https://github.com/itsketii/GestionUniversite"><img src="./assets/project-1.svg" width="49%" alt="GestionUniversite — C#" /></a> <a href="https://github.com/itsketii/MiniTresorerie"><img src="./assets/project-2.svg" width="49%" alt="MiniTresorerie — C#" /></a>
-<a href="https://github.com/itsketii/mini-application-django"><img src="./assets/project-3.svg" width="49%" alt="mini-application-django — Python" /></a> <a href="https://github.com/itsketii/ctxsync"><img src="./assets/project-4.svg" width="49%" alt="ctxsync — Python" /></a>
-<a href="https://github.com/itsketii/Projet-3-SYSTEME-DE-GESTION-DE-BIBLIOTHEQUE"><img src="./assets/project-5.svg" width="49%" alt="Projet-3-SYSTEME-DE-GESTION-DE-BIBLIOTHEQUE — Python" /></a> <a href="https://github.com/itsketii/Projet-4-PORTFOLIO"><img src="./assets/project-6.svg" width="49%" alt="Projet-4-PORTFOLIO — HTML" /></a>
-<br/><sub>✦ Classés par popularité (étoiles, forks & activité) · cliquez sur une carte pour ouvrir le dépôt · 29/12/2026</sub>
+<a href="https://github.com/itsketii/GestionUniversite"><img src="./assets/project-1.svg" width="49%" alt="GestionUniversite — C#" /></a> <a href="https://github.com/itsketii/mini-projet-avance"><img src="./assets/project-2.svg" width="49%" alt="mini-projet-avance — HTML" /></a>
+<a href="https://github.com/itsketii/MiniTresorerie"><img src="./assets/project-3.svg" width="49%" alt="MiniTresorerie — C#" /></a> <a href="https://github.com/itsketii/mini-application-django"><img src="./assets/project-4.svg" width="49%" alt="mini-application-django — Python" /></a>
+<a href="https://github.com/itsketii/formation-l2-kouadio-ketsia"><img src="./assets/project-5.svg" width="49%" alt="formation-l2-kouadio-ketsia — Code" /></a> <a href="https://github.com/itsketii/ctxsync"><img src="./assets/project-6.svg" width="49%" alt="ctxsync — Python" /></a>
+<br/><sub>✦ Classés par popularité (étoiles, forks & activité) · cliquez sur une carte pour ouvrir le dépôt · 30/12/2026</sub>
 <!-- PROJECTS:END -->
 
 <img src="./assets/divider-pulse.svg" width="100%" alt="" />

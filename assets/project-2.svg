@@ -41,15 +41,15 @@
     <text x="428" y="30" text-anchor="end" font-family="-apple-system,sans-serif" font-size="13" fill="#d8b4fe">↗</text>
 
     <!-- Repo title -->
-    <text x="70" y="30" font-family="Georgia,'Times New Roman',serif" font-size="16.5" font-weight="700" fill="#faf5ff">MiniTresorerie</text>
+    <text x="70" y="30" font-family="Georgia,'Times New Roman',serif" font-size="16.5" font-weight="700" fill="#faf5ff">mini projet avance</text>
 
     <!-- Description -->
-    <text x="18" y="59" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="12" fill="#f3e8ff">Application desktop de gestion de trésorerie</text>
-    <text x="18" y="76" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="12" fill="#f3e8ff">(recettes, dépenses et suivi clair).</text>
+    <text x="18" y="59" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="12" fill="#f3e8ff">Dans le cadre de la formation IIT Learn 25-26, il</text>
+    <text x="18" y="76" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="12" fill="#f3e8ff">nous est demandé au jour 3 de faire un mini-…</text>
 
     <!-- Footer metadata -->
-    <circle cx="24" cy="101" r="4.3" fill="#a855f7" />
-    <text x="36" y="105" font-family="'JetBrains Mono',Consolas,monospace" font-size="10.8" fill="#faf5ff">C#</text>
+    <circle cx="24" cy="101" r="4.3" fill="#f9a8d4" />
+    <text x="36" y="105" font-family="'JetBrains Mono',Consolas,monospace" font-size="10.8" fill="#faf5ff">HTML</text>
 
     <rect x="318" y="90" width="112" height="21" rx="10.5" fill="#36166f" fill-opacity="0.9" stroke="#c084fc" stroke-opacity="0.6" stroke-width="1" />
     <text x="374" y="104" text-anchor="middle" font-family="'JetBrains Mono',Consolas,monospace" font-size="10.2" fill="#faf5ff">★ 2  ·  ⑂ 0</text>
