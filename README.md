@@ -11,7 +11,7 @@
 <a href="https://github.com/itsketii/GestionUniversite"><img src="./assets/project-1.svg" width="49%" alt="GestionUniversite — C#" /></a> <a href="https://github.com/itsketii/mini-projet-avance"><img src="./assets/project-2.svg" width="49%" alt="mini-projet-avance — HTML" /></a>
 <a href="https://github.com/itsketii/MiniTresorerie"><img src="./assets/project-3.svg" width="49%" alt="MiniTresorerie — C#" /></a> <a href="https://github.com/itsketii/mini-application-django"><img src="./assets/project-4.svg" width="49%" alt="mini-application-django — Python" /></a>
 <a href="https://github.com/itsketii/formation-l2-kouadio-ketsia"><img src="./assets/project-5.svg" width="49%" alt="formation-l2-kouadio-ketsia — Code" /></a> <a href="https://github.com/itsketii/ctxsync"><img src="./assets/project-6.svg" width="49%" alt="ctxsync — Python" /></a>
-<br/><sub>✦ Classés par popularité (étoiles, forks & activité) · cliquez sur une carte pour ouvrir le dépôt · 01/01/2027</sub>
+<br/><sub>✦ Classés par popularité (étoiles, forks & activité) · cliquez sur une carte pour ouvrir le dépôt · 02/01/2027</sub>
 <!-- PROJECTS:END -->
 
 <img src="./assets/divider-pulse.svg" width="100%" alt="" />
